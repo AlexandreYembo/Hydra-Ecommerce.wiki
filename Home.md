@@ -21,6 +21,13 @@ This repository provides the implementation of Eventsourcing
 
 https://github.com/AlexandreYembo/hydra-eventsourcing
 
+
+### Hydra Integrations
+
+This repository has the integration event that is used to create a communication between the services via Bus (RabbitMQ, etc). This library contains only entities used in E-commerce context.
+
+https://github.com/AlexandreYembo/hydra-ecommerce-integrations
+
 ### Hydra Tests Core
 
 This repository provides the library for Unit tests, integration and automation tests, such an extension for Selenium.
